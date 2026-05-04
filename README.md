@@ -1,2 +1,2 @@
-# assistente-jurdico-2-pwa
-PWA publicado pelo APK Builder
+# assistente-jurdico-2
+Projeto assistente-jurdico-2
